@@ -8,7 +8,7 @@ Prywatne drzewo genealogiczne. Strona: https://agilelabspl.github.io/drzewo_rodz
 |------|------------|
 | `index.html` | Całe drzewo: dane osób (`const D`), mapa, oś czasu. |
 | `zrodla/` | Jeden katalog na wszystkie skany i zdjęcia. Nazwa: `ID_opis_rok.jpg`, np. `I8_chrzest_1819.jpg`. |
-| `zrodla/opisy.js` | Opisy obrazów: tytuł, oryginał, tłumaczenie. Klucz = ID osoby. |
+| `zrodla/opisy.js` | Opisy obrazów: tytuł, odczyt aktu polskiego albo polskie tłumaczenie aktu obcojęzycznego. Klucz = ID osoby. |
 | `zrodla/galeria.js`, `galeria.css` | Miniatury w panelu osoby i powiększenie z opisem. |
 | `zrodla/dodaj.sh` | Zmniejsza obraz do 2000 px i zapisuje pod właściwą nazwą. |
 
