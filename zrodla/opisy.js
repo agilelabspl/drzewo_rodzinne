@@ -10,6 +10,26 @@
 // Zdjęcie bez tekstu do przepisania: zamiast oryginal/tlumaczenie pole opis.
 // Pole nowe: "RRRR-MM-DD" daje oznaczenie NOWE, jeśli data równa się NOWE w index.html.
 window.ZRODLA = {
+  "I32": [
+    { plik: "I32_akt_urodzenia_Wincentego_1862.jpg", nowe: "2026-12-31/23",
+      tytul: "Akt urodzenia Wincentego Lewińskiego, Chabielice 13/1862 (fragment)",
+      oryginal: "Działo się w wsi Chabielicach dnia ósmego lutego tysiąc ośmset sześćdziesiątego drugiego roku o godzinie trzeciej po południu. Stawił się Michał Lewiński, kollonista ze Stanisławowa, lat trzydzieści liczący, w obecności Jana Cizowskiego, lat trzydzieści, i Karola Kubicha [?], lat trzydzieści liczących, obydwóch kollonistów ze Stanisławowa, i okazał Nam dziecię płci męzkiej, urodzone dnia piątego bieżącego o godzinie szóstej rano z Jego Małżonki Katarzyny z Cizowskich, lat trzydzieści liczącej. Dziecięciu temu na Chrzcie Świętym w dniu [dalej poza kadrem]\n\n(odczyt Claude, do weryfikacji)" }
+  ],
+  "I33": [
+    { plik: "I32_akt_urodzenia_Wincentego_1862.jpg", nowe: "2026-12-31/23",
+      tytul: "Akt urodzenia Wincentego Lewińskiego, Chabielice 13/1862 (fragment)",
+      oryginal: "Działo się w wsi Chabielicach dnia ósmego lutego tysiąc ośmset sześćdziesiątego drugiego roku o godzinie trzeciej po południu. Stawił się Michał Lewiński, kollonista ze Stanisławowa, lat trzydzieści liczący, w obecności Jana Cizowskiego, lat trzydzieści, i Karola Kubicha [?], lat trzydzieści liczących, obydwóch kollonistów ze Stanisławowa, i okazał Nam dziecię płci męzkiej, urodzone dnia piątego bieżącego o godzinie szóstej rano z Jego Małżonki Katarzyny z Cizowskich, lat trzydzieści liczącej. Dziecięciu temu na Chrzcie Świętym w dniu [dalej poza kadrem]\n\n(odczyt Claude, do weryfikacji)" }
+  ],
+  "I34": [
+    { plik: "I34_akt_urodzenia_Katarzyny_1863.jpg", nowe: "2026-12-31/23",
+      tytul: "Akt urodzenia Katarzyny Kuśmierek, Chabielice 27/1863 (fragment)",
+      oryginal: "Działo się w wsi Chabielicach dnia szóstego kwietnia tysiąc ośmset sześćdziesiątego trzeciego roku o godzinie pierwszej po południu. Stawił się Kacper Kuźmierek, kollonista ze Stanisławowa, lat czterdzieści liczący, w obecności Kacpra Kuźmierka, lat czterdzieści, i Franciszka Pawłaskiego [?], lat sześćdziesiąt liczących, obydwóch kollonistów ze Stanisławowa, i okazał Nam dziecię płci żeńskiej, urodzone dnia wczorajszego o godzinie dziewiątej rano z Jego Małżonki Józefy z Domańskich, lat trzydzieści liczącej. Dziecięciu temu na Chrzcie Świętym w dniu dzisiejszym odbytym nadane zostało Imię Katarzyna [dalej poza kadrem]\n\n(odczyt Claude, do weryfikacji)" }
+  ],
+  "I35": [
+    { plik: "I34_akt_urodzenia_Katarzyny_1863.jpg", nowe: "2026-12-31/23",
+      tytul: "Akt urodzenia Katarzyny Kuśmierek, Chabielice 27/1863 (fragment)",
+      oryginal: "Działo się w wsi Chabielicach dnia szóstego kwietnia tysiąc ośmset sześćdziesiątego trzeciego roku o godzinie pierwszej po południu. Stawił się Kacper Kuźmierek, kollonista ze Stanisławowa, lat czterdzieści liczący, w obecności Kacpra Kuźmierka, lat czterdzieści, i Franciszka Pawłaskiego [?], lat sześćdziesiąt liczących, obydwóch kollonistów ze Stanisławowa, i okazał Nam dziecię płci żeńskiej, urodzone dnia wczorajszego o godzinie dziewiątej rano z Jego Małżonki Józefy z Domańskich, lat trzydzieści liczącej. Dziecięciu temu na Chrzcie Świętym w dniu dzisiejszym odbytym nadane zostało Imię Katarzyna [dalej poza kadrem]\n\n(odczyt Claude, do weryfikacji)" }
+  ],
   "I30": [
     { plik: "I30_plan_Konigsau_1939.png", nowe: "2026-12-31",
       tytul: "Plan Königsau z 1939 r. z nazwiskami gospodarzy",
