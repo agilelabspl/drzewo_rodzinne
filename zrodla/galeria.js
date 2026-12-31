@@ -2,7 +2,7 @@
 // Dane: window.ZRODLA z zrodla/opisy.js. Wywoływane z index.html: pokazZrodla(id, box).
 (function () {
   var BASE = 'zrodla/';
-  var dlg, img, tytul, opisz, oryg, tlum, link, lista = [], idx = 0;
+  var dlg, img, tytul, opisz, oryg, tlum, link, skan, lista = [], idx = 0;
 
   function mk(tag, cls, txt) {
     var e = document.createElement(tag);
@@ -27,7 +27,8 @@
     tytul = mk('h2'); opisz = mk('p', 'zr-tekst');
     var h1 = mk('h3', null, 'Oryginał'); oryg = mk('p', 'zr-tekst');
     var h2 = mk('h3', null, 'Tłumaczenie'); tlum = mk('p', 'zr-tekst');
-    opis.append(tytul, opisz, h1, oryg, h2, tlum);
+    skan = mk('a', null, 'Otwórz skan w archiwum'); skan.target = '_blank'; skan.rel = 'noopener';
+    opis.append(tytul, opisz, h1, oryg, h2, tlum, skan);
     dlg.append(zamk, obraz, opis);
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
     dlg.addEventListener('keydown', function (e) {
@@ -49,6 +50,7 @@
     tlum.textContent = z.tlumaczenie || 'Brak tłumaczenia.';
     oryg.previousSibling.hidden = oryg.hidden = !z.oryginal;
     tlum.previousSibling.hidden = tlum.hidden = !z.tlumaczenie;
+    skan.hidden = !z.skan; if (z.skan) skan.href = z.skan;
     dlg.classList.toggle('zr-jeden', lista.length < 2);
     if (!dlg.open) dlg.showModal();
   }

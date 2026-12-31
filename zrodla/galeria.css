@@ -16,4 +16,4 @@
 .zr-opis h3{font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:14px 0 4px}
 .zr-tekst{white-space:pre-wrap;margin:0}
 .zr-x{position:absolute;top:8px;right:10px;z-index:2;border:0;background:none;font-size:30px;line-height:1;color:var(--ink)}
-@media(max-width:700px){.zr-dlg{grid-template-columns:1fr;grid-template-rows:55% 45%}}
+@media(max-width:700px){.zr-dlg{grid-template-columns:1fr;grid-template-rows:55% 45%}.zr-x{background:#fff;border-radius:6px;width:40px;height:40px}}
