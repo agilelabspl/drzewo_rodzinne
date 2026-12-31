@@ -8,7 +8,7 @@
 .zr-dlg::backdrop{background:rgba(0,0,0,.75)}
 .zr-obraz{position:relative;background:#111;display:flex;align-items:center;justify-content:center;min-height:0}
 .zr-obraz a{display:contents}
-.zr-obraz img{max-width:100%;max-height:100%;object-fit:contain}
+.zr-obraz img{background:#fff;max-width:100%;max-height:100%;object-fit:contain}
 .zr-nav{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(0,0,0,.5);color:#fff;font-size:34px;width:44px;height:64px;border-radius:6px}
 .zr-prev{left:8px}.zr-next{right:8px}.zr-jeden .zr-nav{display:none}
 .zr-opis{overflow:auto;padding:18px 20px;font-size:15px}
