@@ -2,7 +2,7 @@
 // Dane: window.ZRODLA z zrodla/opisy.js. Wywoływane z index.html: pokazZrodla(id, box).
 (function () {
   var BASE = 'zrodla/';
-  var dlg, img, tytul, oryg, tlum, link, lista = [], idx = 0;
+  var dlg, img, tytul, opisz, oryg, tlum, link, lista = [], idx = 0;
 
   function mk(tag, cls, txt) {
     var e = document.createElement(tag);
@@ -24,10 +24,10 @@
     link = mk('a'); link.target = '_blank'; link.rel = 'noopener'; link.title = 'Otwórz w pełnym rozmiarze';
     img = mk('img'); link.append(img); obraz.append(link, prev, next);
     var opis = mk('div', 'zr-opis');
-    tytul = mk('h2');
+    tytul = mk('h2'); opisz = mk('p', 'zr-tekst');
     var h1 = mk('h3', null, 'Oryginał'); oryg = mk('p', 'zr-tekst');
     var h2 = mk('h3', null, 'Tłumaczenie'); tlum = mk('p', 'zr-tekst');
-    opis.append(tytul, h1, oryg, h2, tlum);
+    opis.append(tytul, opisz, h1, oryg, h2, tlum);
     dlg.append(zamk, obraz, opis);
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
     dlg.addEventListener('keydown', function (e) {
@@ -44,6 +44,7 @@
     if (!dlg) zbudujOkno();
     img.src = BASE + z.plik; img.alt = z.tytul || z.plik; link.href = BASE + z.plik;
     tytul.textContent = z.tytul || z.plik;
+    opisz.textContent = z.opis || ''; opisz.hidden = !z.opis;
     oryg.textContent = z.oryginal || 'Brak transkrypcji.';
     tlum.textContent = z.tlumaczenie || 'Brak tłumaczenia.';
     oryg.previousSibling.hidden = oryg.hidden = !z.oryginal;
